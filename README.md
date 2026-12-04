@@ -2,7 +2,7 @@
   <img src="https://cdn.modrinth.com/data/R7Y6yjIm/588efddbe55c758202e3503892fc59b9de98e2a9.jpeg" width="250">
 </p>
 
-# Thorium
+# Thorium Renderer
 
 [![Thorium Modrinth](https://img.shields.io/badge/Thorium-Modrinth-darkgreen?style=for-the-badge&logo=https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSW8EAqEiKCkEgSo3B1FgaEFBhF16nzwRhqzqaorZuaPilXyVM4mN1KwvBK&s=10)](https://modrinth.com/project/thorium-forge) <a href='https://www.curseforge.com/minecraft/mc-mods/thorium-fps'>[![Nav API GitHub](https://img.shields.io/badge/Thorium-Curseforge-orange?style=for-the-badge&logo=https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSW8EAqEiKCkEgSo3B1FgaEFBhF16nzwRhqzqaorZuaPilXyVM4mN1KwvBK&s=10)](https://www.curseforge.com/minecraft/mc-mods/thorium-fps)
 
